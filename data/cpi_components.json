@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-10",
-  "latest_date": "2026-09",
+  "last_updated": "2026-12-11",
+  "latest_date": "2026-11",
   "dates": [
     "2019-01",
     "2019-02",
@@ -93,13 +93,14 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-11"
   ],
   "components": [
     {
       "name": "Shelter",
-      "current": 3.2,
-      "prev_change": 0.2,
+      "current": 3.7,
+      "prev_change": 0.5,
       "series": [
         3.2,
         3.4,
@@ -192,13 +193,14 @@
         3.3,
         3.2,
         3.0,
-        3.2
+        3.2,
+        3.7
       ]
     },
     {
       "name": "Energy",
-      "current": 20.4,
-      "prev_change": 4.4,
+      "current": 14.1,
+      "prev_change": -6.3,
       "series": [
         -5.8,
         -5.4,
@@ -291,13 +293,14 @@
         15.5,
         14.4,
         16.0,
-        20.4
+        20.4,
+        14.1
       ]
     },
     {
       "name": "Food",
-      "current": 2.5,
-      "prev_change": -0.1,
+      "current": 3.4,
+      "prev_change": 0.9,
       "series": [
         1.6,
         2.0,
@@ -390,13 +393,14 @@
         3.0,
         2.9,
         2.6,
-        2.5
+        2.5,
+        3.4
       ]
     },
     {
       "name": "Transport",
-      "current": 7.8,
-      "prev_change": 1.8,
+      "current": 5.7,
+      "prev_change": -2.1,
       "series": [
         -1.6,
         -1.4,
@@ -489,13 +493,14 @@
         6.2,
         5.6,
         6.0,
-        7.8
+        7.8,
+        5.7
       ]
     },
     {
       "name": "Medical",
-      "current": 1.5,
-      "prev_change": -0.1,
+      "current": 1.6,
+      "prev_change": 0.1,
       "series": [
         1.9,
         1.8,
@@ -588,13 +593,14 @@
         2.0,
         1.7,
         1.6,
-        1.5
+        1.5,
+        1.6
       ]
     },
     {
       "name": "Apparel",
-      "current": 3.4,
-      "prev_change": -0.2,
+      "current": 3.8,
+      "prev_change": 0.4,
       "series": [
         -0.3,
         -1.0,
@@ -687,13 +693,14 @@
         3.9,
         3.9,
         3.6,
-        3.4
+        3.4,
+        3.8
       ]
     },
     {
       "name": "Education",
-      "current": 2.3,
-      "prev_change": 0.1,
+      "current": 2.2,
+      "prev_change": -0.1,
       "series": [
         0.3,
         0.6,
@@ -786,7 +793,8 @@
         -0.1,
         0.5,
         2.2,
-        2.3
+        2.3,
+        2.2
       ]
     }
   ]
