@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "countries": {
     "us": {
       "name": "미국",
       "flag": "🇺🇸",
       "bank": "Fed",
-      "current": 4.15,
-      "prev_change": 0.15
+      "current": 4.16,
+      "prev_change": 0.16
     },
     "kr": {
       "name": "한국",
@@ -688,7 +688,7 @@
       3.87,
       4.0,
       4.0,
-      4.15
+      4.16
     ],
     "kr": [
       4.76,
