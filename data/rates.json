@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "countries": {
     "us": {
       "name": "미국",
       "flag": "🇺🇸",
       "bank": "Fed",
-      "current": 4.17,
-      "prev_change": 0.17
+      "current": 4.18,
+      "prev_change": 0.18
     },
     "kr": {
       "name": "한국",
@@ -19,8 +19,8 @@
       "name": "유로존",
       "flag": "🇪🇺",
       "bank": "ECB",
-      "current": 2.71,
-      "prev_change": 0.06
+      "current": 2.72,
+      "prev_change": 0.07
     },
     "jp": {
       "name": "일본",
@@ -688,7 +688,7 @@
       3.87,
       4.0,
       4.0,
-      4.17
+      4.18
     ],
     "kr": [
       4.76,
@@ -1340,7 +1340,7 @@
       2.53,
       2.65,
       2.65,
-      2.71
+      2.72
     ],
     "jp": [
       0.02,
